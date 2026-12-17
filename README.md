@@ -13,5 +13,6 @@ This is the repository of the activity III.
 * Added the basic structure to the HTML file.
 * Added footer and header.
 * Added images for content section.
-* Added content and menu. 
+* Added content and menu.
+* Improved the website design by adding new colors, animations, interactive cards, and a more creative layout using HTML and CSS.
 
